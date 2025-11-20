@@ -1,0 +1,51 @@
+/* Reset básico */
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  padding: 20px;
+  position: fixed;
+  width: 100%;
+  background: #0c0122;
+  top: 0;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  color: white;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color: white;
+    font-size:15px; 
+}
+.nav-links a:hover {
+    color:blue;
+}
+
+.navbar h1:hover{
+  font-size: 26px;
+  transition: 5s;
+}
+.foto-perfil {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;  /* deixa redonda */
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #444;
+}
